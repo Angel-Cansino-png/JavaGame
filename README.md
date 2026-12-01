@@ -1,2 +1,2 @@
-# JavaGame
-My Java snake game
+# C++Game
+My C++ snake game
